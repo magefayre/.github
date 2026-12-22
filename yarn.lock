@@ -1826,9 +1826,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@renovatebot/base-image@npm:14.17.0":
-  version: 14.17.0
-  resolution: "@renovatebot/base-image@npm:14.17.0"
+"@renovatebot/base-image@npm:14.18.3":
+  version: 14.18.3
+  resolution: "@renovatebot/base-image@npm:14.18.3"
   dependencies:
     "@containerbase/base": "npm:15.1.53"
   peerDependencies:
@@ -1836,7 +1836,7 @@ __metadata:
   peerDependenciesMeta:
     zod:
       optional: true
-  checksum: 10c0/cebbf09eb7745abe9fd939f0a1e9f10b9edf213670ae9b1922c1dede9889779b258f7ff8263b150c2f73f6370585279cdcd678cc8f499fd562cea9e77269db42
+  checksum: 10c0/63fa5aed2a7f9bcf8a9e0c0b3aa671fa313f36ce1b20ba40fb726f2a6ff53687a044060bc42dd00034f9bb869a4147d651a1c95ccfbc4c3e1a1d6739106955c5
   languageName: node
   linkType: hard
 
@@ -2649,10 +2649,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"argparse@npm:^3.0.3":
-  version: 3.0.3
-  resolution: "argparse@npm:3.0.3"
-  checksum: 10c0/8d715f1c4bb0aa14a8b8ee749d6ab6f12d380caba33139d527cac79988af152cfd160f152c3964c76c7ea473f1899bd0989bd1e9cfdba22e68f50b6a4b5c9d0d
+"argparse@npm:^3.0.4":
+  version: 3.0.5
+  resolution: "argparse@npm:3.0.5"
+  checksum: 10c0/8f2b05d17ebe7e8a45efdc95153ff34934945dc69d095e02af71670f8adcfd820f48a3dbb7512529c8a3e0abcf53b3373d4f4cfa9234a8b14aa7935770bba27d
   languageName: node
   linkType: hard
 
@@ -4892,9 +4892,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"google-auth-library@npm:11.4.0":
-  version: 11.4.0
-  resolution: "google-auth-library@npm:11.4.0"
+"google-auth-library@npm:11.4.1":
+  version: 11.4.1
+  resolution: "google-auth-library@npm:11.4.1"
   dependencies:
     base64-js: "npm:^1.3.0"
     ecdsa-sig-formatter: "npm:^1.0.11"
@@ -4902,7 +4902,7 @@ __metadata:
     gcp-metadata: "npm:^9.2.1"
     google-logging-utils: "npm:^2.1.0"
     jws: "npm:^4.0.0"
-  checksum: 10c0/c203e5a9fd1a8c6f531341d608933dd0213a1c6aea5fc249c7d7b2589373ecc62d1d3666cdd0873cba0f0a54dc9473b5cbaaea1e108eddf6714a3be5d945dff2
+  checksum: 10c0/94d2fbb11a1d0fc9a9505e0216fec64c786593ea9294ae0f108781a4c8b7123ae3b7f1c95b14c5d501a9d566d59e24663ef96043aa631210d3a4f4e67a142a31
   languageName: node
   linkType: hard
 
@@ -5188,10 +5188,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ignore@npm:7.0.17, ignore@npm:^7.0.5":
-  version: 7.0.17
-  resolution: "ignore@npm:7.0.17"
-  checksum: 10c0/f2388933dac1c50c95c9b592b478c3c0204f9bfab7f481bb5dbd953f77ce3d22be2483b82e76c784cfed34735d8a362533e4eeaa9e08cdf1bc998ac75bfcdf2e
+"ignore@npm:7.0.18, ignore@npm:^7.0.5":
+  version: 7.0.18
+  resolution: "ignore@npm:7.0.18"
+  checksum: 10c0/7aaf2c46f9cc1f5324025e649dddb523c831ed7b0d24c7559b46e6c44cd950b411d362d443cdc6834987bb0a6574ef44c4bee23b587d55b698cbc69ea37dcfb7
   languageName: node
   linkType: hard
 
@@ -5888,12 +5888,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"linkify-it@npm:^6.1.0":
-  version: 6.1.0
-  resolution: "linkify-it@npm:6.1.0"
+"linkify-it@npm:^6.1.2":
+  version: 6.1.2
+  resolution: "linkify-it@npm:6.1.2"
   dependencies:
     uc.micro: "npm:^3.0.0"
-  checksum: 10c0/9b2b25244088dc345698fae7d3801c505f001dd0fa052298236bbc49f34e9c744ea73b53801635909a6a411e3b046074b13047aba47b72e26922114a89fea691
+  checksum: 10c0/eb2eba1630d2b514c8e7fa3093f5501c93fea5c948318f5e335bc1c8003d114765a0090d1f69f485e4f286c1ea53b801786ccbbd3501521125875c16a6138a3e
   languageName: node
   linkType: hard
 
@@ -6015,19 +6015,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"markdown-it@npm:15.0.3":
-  version: 15.0.3
-  resolution: "markdown-it@npm:15.0.3"
+"markdown-it@npm:15.1.0":
+  version: 15.1.0
+  resolution: "markdown-it@npm:15.1.0"
   dependencies:
-    argparse: "npm:^3.0.3"
+    argparse: "npm:^3.0.4"
     entities: "npm:^8.1.0"
-    linkify-it: "npm:^6.1.0"
+    linkify-it: "npm:^6.1.2"
     mdurl: "npm:^2.1.0"
     punycode.js: "npm:^2.3.1"
     uc.micro: "npm:^3.0.0"
   bin:
     markdown-it: bin/markdown-it.mjs
-  checksum: 10c0/49e23f7c3b66bceaf4f411854db971eb103db16bdff5643861d5effd2f9b41b64fdeb1d9c43052d3cc7506df4f32ee58d6d5b21631a9abbe53de3c0e30480fd2
+  checksum: 10c0/20a0fdb8e24bdafa29ee40a5a3388d3267273b4c99fcb496c9d27baaa27d7bf6d1d16487fb8fffe18e102d39fe5a5889579d8931a9a6383fbe41e1e0ce833eda
   languageName: node
   linkType: hard
 
@@ -7590,9 +7590,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.47.1":
-  version: 45.47.1
-  resolution: "renovate@npm:45.47.1"
+"renovate@npm:45.48.4":
+  version: 45.48.4
+  resolution: "renovate@npm:45.48.4"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -7625,7 +7625,7 @@ __metadata:
     "@pnpm/parse-overrides": "npm:1001.0.4"
     "@qnighy/marshal": "npm:0.1.3"
     "@redis/client": "npm:6.4.0"
-    "@renovatebot/base-image": "npm:14.17.0"
+    "@renovatebot/base-image": "npm:14.18.3"
     "@renovatebot/detect-tools": "npm:5.0.0"
     "@renovatebot/good-enough-parser": "npm:4.0.3"
     "@renovatebot/osv-offline": "npm:4.5.13"
@@ -7666,11 +7666,11 @@ __metadata:
     github-url-from-git: "npm:1.5.0"
     glob: "npm:14.0.9"
     global-agent: "npm:3.0.0"
-    google-auth-library: "npm:11.4.0"
+    google-auth-library: "npm:11.4.1"
     got: "npm:16.3.2"
     graph-data-structure: "npm:4.5.0"
     handlebars: "npm:4.7.10"
-    ignore: "npm:7.0.17"
+    ignore: "npm:7.0.18"
     ini: "npm:6.0.0"
     json-dup-key-validator: "npm:1.0.3"
     json-stringify-pretty-compact: "npm:4.0.0"
@@ -7679,7 +7679,7 @@ __metadata:
     jsonc-weaver: "npm:0.3.1"
     klona: "npm:2.0.6"
     luxon: "npm:3.7.2"
-    markdown-it: "npm:15.0.3"
+    markdown-it: "npm:15.1.0"
     markdown-table: "npm:3.1.0"
     minimatch: "npm:11.0.13"
     moo: "npm:0.5.3"
@@ -7726,7 +7726,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10c0/cfeff19a1b2fae47adf42fa7dc55726d370e53053bea40ea95e3c1c0292c4366d9f90788413fd3937a22f01778fb7f92a284eb2947f22313015991219d4075ac
+  checksum: 10c0/a2e3046e4301e615a622be1fb71d1815446da945da0fdcb92c40874005901074f4d49e545002a2e212d952f1359904b167ef275936e71fa4223b8b99db15c42a
   languageName: node
   linkType: hard
 
@@ -7884,7 +7884,7 @@ __metadata:
     husky: "npm:9.1.7"
     lint-staged: "npm:17.7.1"
     prettier: "npm:3.10.3"
-    renovate: "npm:45.47.1"
+    renovate: "npm:45.48.4"
   languageName: unknown
   linkType: soft
 
