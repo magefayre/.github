@@ -3360,10 +3360,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"croner@npm:11.2.0":
-  version: 11.2.0
-  resolution: "croner@npm:11.2.0"
-  checksum: 10c0/6402a195eda23dcb51f035572c67cb2168dd3a12753b1a29cec5faaa602f60618087c18d56098974016b3e5c468db519a67e2b63db114b12c84df40dbbc2bed6
+"croner@npm:11.2.1":
+  version: 11.2.1
+  resolution: "croner@npm:11.2.1"
+  checksum: 10c0/0937f9d5f4c99083a4c973bb82f296fe3e2d80a7326caa2703f8e0fe38840555bd2c8554f01abf4edaabe07e6eaa3d6c3e71c752f820b430cd1eb1082dbfcf5d
   languageName: node
   linkType: hard
 
@@ -7449,9 +7449,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.60.6":
-  version: 45.60.6
-  resolution: "renovate@npm:45.60.6"
+"renovate@npm:45.60.7":
+  version: 45.60.7
+  resolution: "renovate@npm:45.60.7"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -7506,7 +7506,7 @@ __metadata:
     clean-git-ref: "npm:2.0.1"
     commander: "npm:15.1.0"
     common-tags: "npm:1.8.2"
-    croner: "npm:11.2.0"
+    croner: "npm:11.2.1"
     cronstrue: "npm:3.71.0"
     deepmerge: "npm:4.3.1"
     dequal: "npm:2.0.3"
@@ -7585,7 +7585,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10c0/9e313516191c739bf8d347e34ff21d81ae09359708d0787dc16c1d12336b5ef1c9cb4a4fbdf8a7dacec153049e54e32380c25d2ef55d4b4f355426e71cf11baf
+  checksum: 10c0/e10eaaafc3bef755a79e85ddaba6485985d3e4bf385174fc8e9dd61c5366540d16e894e333c96f9f4c52512572d8b554c2427ef1e6453c2af551ff562d2f6c72
   languageName: node
   linkType: hard
 
@@ -7732,7 +7732,7 @@ __metadata:
     husky: "npm:9.1.7"
     lint-staged: "npm:17.7.1"
     prettier: "npm:3.10.3"
-    renovate: "npm:45.60.6"
+    renovate: "npm:45.60.7"
   languageName: unknown
   linkType: soft
 
